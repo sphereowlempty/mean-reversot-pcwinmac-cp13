@@ -1,4 +1,4 @@
-# 
+# VIP mean reversion trading bot plantillas for Mac OS | Profesional mean reversion trading bot plantillas for PC Windows. Featuring API de intercambio descentralizado and análisis de momento — optimized for maximum performance.
 
 
 
